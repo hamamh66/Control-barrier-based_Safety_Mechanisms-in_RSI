@@ -1,0 +1,7 @@
+{
+ "title":"Safety-calibrated control barriers for adaptive systems: power-mean calibration and planar robot experiments",
+ "description":"Reproducible software, executed notebook, simulation outputs and figures for matched component floors. The study covers 600,000 sampled vectors, 300 single-channel erosion cases and 14,700 controller runs on 300 shared synthetic routes. The replication ZIP contains all Version 2 data. The legacy UVIF demonstration is separate.",
+ "creators":[{"name":"Hamam, Habib","affiliation":"Université de Moncton"}],
+ "license":"mit","upload_type":"software","version":"2.0.0",
+ "keywords":["control barrier functions","power means","adaptive control","robot simulation","safety filters"]
+}
